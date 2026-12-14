@@ -13,6 +13,8 @@ export type MentoringPacket = {
   payment: string
   paymentDetails?: string[]
   highlights: string[]
+  /** Gói có trang riêng tại app/courses/<group>/<slug>/page.tsx, không dùng trang chi tiết chung. */
+  customPage?: boolean
 }
 
 export type PacketGroup = {
@@ -476,6 +478,25 @@ Hồ sơ ngoại khóa xuất sắc và thuyết phục sẽ là bàn đạp cho
       "Hỗ trợ dịch thuật, công chứng, hợp pháp hóa lãnh sự giấy tờ",
       "Nhiều dịch vụ đi kèm linh hoạt với nhu cầu của mentee"
     ],
+  },
+  {
+    id: "yellow-stamp-tro-ly-giay-to",
+    group: "yellow-stamp",
+    slug: "tro-ly-giay-to",
+    title: "Trợ lý giấy tờ",
+    shortDescription: "Nhắc deadline, theo dõi chứng chỉ, lo giấy tờ, mở tài khoản và điền đơn apply cùng mentee.",
+    longDescription:
+      "Trợ lý giấy tờ giám sát và hỗ trợ sát sao mọi chi tiết về tiến độ, lịch trình và thủ tục — từ ngày khởi động đến khi hồ sơ được nộp thành công.",
+    price: "Từ 1.200.000đ / trường",
+    length: "Từ lúc lập lộ trình đến khi nộp hồ sơ",
+    format: "Online + hỗ trợ thủ tục",
+    payment: "Theo số trường apply",
+    highlights: [
+      "Nhắc và đôn đốc deadline, điểm thi chuẩn hoá",
+      "Mở tài khoản và điền đơn apply",
+      "Dịch thuật, hợp pháp hoá và gửi hồ sơ sang trường (dịch vụ thêm)",
+    ],
+    customPage: true,
   },
 ]
 

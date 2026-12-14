@@ -34,7 +34,7 @@ const groupBadgeStyles = {
 const semScholarsFacebookURL = "https://www.facebook.com/SEMScholarsTeam"
 
 export function generateStaticParams() {
-  return mentoringPackets.map((packet) => ({
+  return mentoringPackets.filter((packet) => !packet.customPage).map((packet) => ({
     group: packet.group,
     slug: packet.slug,
   }))
