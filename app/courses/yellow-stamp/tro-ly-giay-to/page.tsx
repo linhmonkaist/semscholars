@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Clock3, Eye, Mail, TrendingUp } from "lucide-react"
+import { Clock3, Eye, Mail, Phone, TrendingUp } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Trợ lý giấy tờ | SEM Scholars",
@@ -9,6 +9,8 @@ export const metadata: Metadata = {
 }
 
 const contactEmail = "semscholars.team@gmail.com"
+const salesPhone = "0912852643"
+const salesPhoneDisplay = "0912 852 643"
 const semScholarsFacebookURL = "https://www.facebook.com/SEMScholarsTeam"
 
 const highlights = [
@@ -319,6 +321,13 @@ export default function TroLyGiayToPage() {
             </p>
           </div>
           <div className="flex flex-col gap-3">
+            <a
+              href={`tel:${salesPhone}`}
+              className="inline-flex items-center gap-2 text-white underline underline-offset-4 hover:text-[#F6E7E9]"
+            >
+              <Phone aria-hidden="true" className="h-5 w-5" />
+              Zalo / Hotline: {salesPhoneDisplay}
+            </a>
             <a
               href={`mailto:${contactEmail}`}
               className="inline-flex items-center gap-2 text-white underline underline-offset-4 hover:text-[#F6E7E9]"
