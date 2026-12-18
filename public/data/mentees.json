@@ -465,7 +465,7 @@
     "degree": "Bachelor"
   },
   {
-    "id": "vinin.Korea.study@gmail.com",
+    "id": "vinin.kr.study@gmail.com",
     "name": "Vĩnh Nguyên",
     "image": "",
     "scholarships": [
@@ -2293,7 +2293,7 @@
     "degree": "Bachelor"
   },
   {
-    "id": "ducnguyen@kaist.ac.Korea",
+    "id": "ducnguyen@kaist.ac.kr",
     "name": "Nguyễn Văn Đức",
     "image": "",
     "scholarships": [
@@ -3646,5 +3646,171 @@
       "Phương Ngọc"
     ],
     "degree": "Master"
+  },
+  {
+    "id": "nguyennhatquang.some.random.email@gmail.com",
+    "name": "Nguyễn Nhật Quang",
+    "image": "",
+    "scholarships": [
+      "KAIST Scholarship"
+    ],
+    "universities": [
+      "KAIST"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Computer Science"
+    ],
+    "mentors": [
+      "Ngọc Mai"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "buily4133@gmail.com",
+    "name": "Bùi Hương Ly",
+    "image": "",
+    "scholarships": [
+      "Romanian MFA Scholarship"
+    ],
+    "universities": [],
+    "countries": [
+      "Romania"
+    ],
+    "majors": [],
+    "mentors": [
+      "Ngọc Mai"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "leminhanh61003@gmail.com",
+    "name": "Lê Minh Anh",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "SNU",
+      "Ewha"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Korean Language and Literature"
+    ],
+    "mentors": [
+      "Hoàng Ngọc"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "pbngoc1401@gmail.com",
+    "name": "Phạm Bảo Ngọc",
+    "image": "",
+    "scholarships": [
+      "SKKU Scholarship"
+    ],
+    "universities": [
+      "SKKU"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Film, Television & Multimedia"
+    ],
+    "mentors": [
+      "Hoàng Liên"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "phamthucanh2792001@gmail.com",
+    "name": "Phạm Thục Anh",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Ewha"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Development Cooperation"
+    ],
+    "mentors": [
+      "Phương Ngọc"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "nguyenhaianh070220@gmail.com",
+    "name": "Nguyễn Hải Anh",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Ewha"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Communication & Media"
+    ],
+    "mentors": [
+      "Hoàng Liên",
+      "Linh Mon"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "nggtruc2003@gmail.com",
+    "name": "Nguyễn Thị Trúc",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Ewha"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "International Trade"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "hathuongxuxi@gmail.com",
+    "name": "Nguyễn Hà Thương",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "SNU"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Political Science & International Relations"
+    ],
+    "mentors": [
+      "Hoàng Liên"
+    ],
+    "degree": "Bachelor"
   }
 ]
