@@ -3854,5 +3854,26 @@
       "Ngân Giang"
     ],
     "degree": "Bachelor"
+  },
+  {
+    "id": "mnlinh2008@gmail.com",
+    "name": "Mai Ngọc Linh",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Yonsei GLC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Media & Communication"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
   }
 ]
