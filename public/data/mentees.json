@@ -3812,5 +3812,47 @@
       "Hoàng Liên"
     ],
     "degree": "Bachelor"
+  },
+  {
+    "id": "tihon16092003@gmail.com",
+    "name": "Trần Uyển Nhi",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Dongguk"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Business"
+    ],
+    "mentors": [
+      "Phương Ngọc"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "phanthuyhuong2008@gmail.com",
+    "name": "Phan Thùy Hương",
+    "image": "",
+    "scholarships": [
+      "Yonsei GLC Scholarship"
+    ],
+    "universities": [
+      "Yonsei GLC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "International Commerce"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
   }
 ]
