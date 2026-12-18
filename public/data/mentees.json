@@ -3712,16 +3712,19 @@
     "name": "Phạm Bảo Ngọc",
     "image": "",
     "scholarships": [
-      "SKKU Scholarship"
+      "SKKU Scholarship",
+      "Admission"
     ],
     "universities": [
-      "SKKU"
+      "SKKU",
+      "Yonsei GLC"
     ],
     "countries": [
       "Korea"
     ],
     "majors": [
-      "Film, Television & Multimedia"
+      "Film, Television & Multimedia",
+      "Media & Communication"
     ],
     "mentors": [
       "Hoàng Liên"
@@ -3810,6 +3813,69 @@
     ],
     "mentors": [
       "Hoàng Liên"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "tihon16092003@gmail.com",
+    "name": "Trần Uyển Nhi",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Dongguk"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Business"
+    ],
+    "mentors": [
+      "Phương Ngọc"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "phanthuyhuong2008@gmail.com",
+    "name": "Phan Thùy Hương",
+    "image": "",
+    "scholarships": [
+      "Yonsei GLC Scholarship"
+    ],
+    "universities": [
+      "Yonsei GLC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "International Commerce"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "mnlinh2008@gmail.com",
+    "name": "Mai Ngọc Linh",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Yonsei GLC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Media & Communication"
+    ],
+    "mentors": [
+      "Ngân Giang"
     ],
     "degree": "Bachelor"
   }
