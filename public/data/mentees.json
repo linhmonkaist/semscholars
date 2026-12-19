@@ -3690,11 +3690,13 @@
     "name": "Lê Minh Anh",
     "image": "",
     "scholarships": [
-      "Admission"
+      "Admission",
+      "Hanyang Scholarship"
     ],
     "universities": [
       "SNU",
-      "Ewha"
+      "Ewha",
+      "Hanyang"
     ],
     "countries": [
       "Korea"
@@ -3703,7 +3705,7 @@
       "Korean Language and Literature"
     ],
     "mentors": [
-      "Hoàng Ngọc"
+      "Hồng Ngọc"
     ],
     "degree": "Master"
   },
@@ -3712,16 +3714,19 @@
     "name": "Phạm Bảo Ngọc",
     "image": "",
     "scholarships": [
-      "SKKU Scholarship"
+      "SKKU Scholarship",
+      "Admission"
     ],
     "universities": [
-      "SKKU"
+      "SKKU",
+      "Yonsei GLC"
     ],
     "countries": [
       "Korea"
     ],
     "majors": [
-      "Film, Television & Multimedia"
+      "Film, Television & Multimedia",
+      "Media & Communication"
     ],
     "mentors": [
       "Hoàng Liên"
@@ -3776,10 +3781,12 @@
     "name": "Nguyễn Thị Trúc",
     "image": "",
     "scholarships": [
-      "Admission"
+      "Admission",
+      "Sogang Scholarship"
     ],
     "universities": [
-      "Ewha"
+      "Ewha",
+      "Sogang"
     ],
     "countries": [
       "Korea"
@@ -3812,5 +3819,138 @@
       "Hoàng Liên"
     ],
     "degree": "Bachelor"
+  },
+  {
+    "id": "tihon16092003@gmail.com",
+    "name": "Trần Uyển Nhi",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Dongguk"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Business"
+    ],
+    "mentors": [
+      "Phương Ngọc"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "phanthuyhuong2008@gmail.com",
+    "name": "Phan Thùy Hương",
+    "image": "",
+    "scholarships": [
+      "Yonsei GLC Scholarship",
+      "Yonsei UIC Scholarship"
+    ],
+    "universities": [
+      "Yonsei GLC",
+      "Yonsei UIC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "International Commerce",
+      "Economics"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "mnlinh2008@gmail.com",
+    "name": "Mai Ngọc Linh",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Yonsei GLC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Media & Communication"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "dieuthuy1142003@gmail.com",
+    "name": "Trương Thị Diệu Thúy",
+    "image": "",
+    "scholarships": [
+      "Admission"
+    ],
+    "universities": [
+      "Soongsil"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Business"
+    ],
+    "mentors": [
+      "Phương Ngọc"
+    ],
+    "degree": "Master"
+  },
+  {
+    "id": "lehoangtramy1@gmail.com",
+    "name": "Lê Hoàng Trà My",
+    "image": "",
+    "scholarships": [
+      "Yonsei UIC Scholarship"
+    ],
+    "universities": [
+      "Yonsei UIC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Economics"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
+  },
+  {
+    "id": "hbao1310@gmail.com",
+    "name": "Hoàng Bảo",
+    "image": "",
+    "scholarships": [
+      "KAIST Scholarship",
+      "POSTECH Scholarship"
+    ],
+    "universities": [
+      "KAIST",
+      "POSTECH"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Chemical and Biomolecular Engineering",
+      "Materials Science and Engineering"
+    ],
+    "mentors": [
+      "Thế Phúc",
+      "Thành Trung"
+    ],
+    "degree": "Master"
   }
 ]
