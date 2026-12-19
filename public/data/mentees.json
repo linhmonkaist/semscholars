@@ -3781,10 +3781,12 @@
     "name": "Nguyễn Thị Trúc",
     "image": "",
     "scholarships": [
-      "Admission"
+      "Admission",
+      "Sogang Scholarship"
     ],
     "universities": [
-      "Ewha"
+      "Ewha",
+      "Sogang"
     ],
     "countries": [
       "Korea"
@@ -3844,16 +3846,19 @@
     "name": "Phan Thùy Hương",
     "image": "",
     "scholarships": [
-      "Yonsei GLC Scholarship"
+      "Yonsei GLC Scholarship",
+      "Yonsei UIC Scholarship"
     ],
     "universities": [
-      "Yonsei GLC"
+      "Yonsei GLC",
+      "Yonsei UIC"
     ],
     "countries": [
       "Korea"
     ],
     "majors": [
-      "International Commerce"
+      "International Commerce",
+      "Economics"
     ],
     "mentors": [
       "Ngân Giang"
