@@ -3927,5 +3927,30 @@
       "Ngân Giang"
     ],
     "degree": "Bachelor"
+  },
+  {
+    "id": "hbao1310@gmail.com",
+    "name": "Hoàng Bảo",
+    "image": "",
+    "scholarships": [
+      "KAIST Scholarship",
+      "POSTECH Scholarship"
+    ],
+    "universities": [
+      "KAIST",
+      "POSTECH"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Chemical and Biomolecular Engineering",
+      "Materials Science and Engineering"
+    ],
+    "mentors": [
+      "Thế Phúc",
+      "Thành Trung"
+    ],
+    "degree": "Master"
   }
 ]
