@@ -3906,5 +3906,26 @@
       "Phương Ngọc"
     ],
     "degree": "Master"
+  },
+  {
+    "id": "lehoangtramy1@gmail.com",
+    "name": "Lê Hoàng Trà My",
+    "image": "",
+    "scholarships": [
+      "Yonsei UIC Scholarship"
+    ],
+    "universities": [
+      "Yonsei UIC"
+    ],
+    "countries": [
+      "Korea"
+    ],
+    "majors": [
+      "Economics"
+    ],
+    "mentors": [
+      "Ngân Giang"
+    ],
+    "degree": "Bachelor"
   }
 ]
